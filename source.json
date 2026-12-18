@@ -4,13 +4,18 @@
   "version": "v12.0.0",
   "commit_sha": "35af41f9f4dbd3572389d98fda9e2c98da99c37a",
   "url": "https://github.com/foo-software/lighthouse-check-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
   "node_artifact": {
-    "gcs_uri": "gs://prod-actions-node-artifacts/node-artifacts/foo-software/lighthouse-check-action/v12.0.0/sha256-51ec2ed63387502dba9b30822c93483dceb35fdf090735080936a739dc980990.tar.gz",
-    "sha256": "51ec2ed63387502dba9b30822c93483dceb35fdf090735080936a739dc980990",
-    "size_bytes": 35529974
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/foo-software/lighthouse-check-action/v12.0.0/sha256-0a2ef55186dd208423d5db04b2b7cd3e5c93e081d3f3b36f29ed996d13cc4ed4.tar.gz",
+    "sha256": "0a2ef55186dd208423d5db04b2b7cd3e5c93e081d3f3b36f29ed996d13cc4ed4",
+    "size_bytes": 37119162
+  },
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/foo-software/lighthouse-check-action/v12.0.0/sha256-f5107f9c9929790376132a9d64c36747aecf7f5c641bc528830d99cf55e54cde.tar.gz",
+    "sha256": "f5107f9c9929790376132a9d64c36747aecf7f5c641bc528830d99cf55e54cde",
+    "size_bytes": 3915
   }
 }
